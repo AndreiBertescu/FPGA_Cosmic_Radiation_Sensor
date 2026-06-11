@@ -66,6 +66,9 @@ DOI: [10.1109/EMES65692.2025.11045622](https://doi.org/10.1109/EMES65692.2025.11
 4. **Power and Cross-Section Optimization for FPGA Sensor**  
 S. Popa, A. Bertescu, C. Furtună et al., *“Power and Cross-Section Optimization for an FPGA-Based Cosmic Radiation Sensor,”* in 2025 32nd IEEE International Conference on Electronics, Circuits and Systems (ICECS), 2025, pp. 1–4.
 
+5. **Feasibility Study of Spartan UltraScale+ for Radiation Detection**
+   A. Bertescu, Ș. Popa, and R.-M. Coliban, *“Feasibility of Nuclear Radiation Detection Using the SRAMs in AMD Spartan UltraScale+ FPGAs,”* in Proceedings of the 13th International Conference on Electrical and Electronics Engineering (ICEEE), 2026.
+
 ---
 
 ## Photos
